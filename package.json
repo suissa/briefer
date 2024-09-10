@@ -4,7 +4,10 @@
   "main": "index.js",
   "repository": "git@github.com:ergomake/nora.git",
   "private": true,
-  "workspaces": ["apps/*", "packages/*"],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "packageManager": "yarn@1.22.22",
   "scripts": {
     "build": "turbo run build",
@@ -12,7 +15,8 @@
     "dev": "turbo run dev",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "lint": "turbo run lint",
-    "test": "turbo run test"
+    "test": "turbo run test",
+    "preinstall": "node preinstall.js"
   },
   "devDependencies": {
     "eslint-config-custom": "*",
